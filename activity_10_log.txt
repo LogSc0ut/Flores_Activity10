@@ -1,0 +1,53 @@
+Logs:
+Hostname: logscout
+IP Address: 10.1.1.2
+
+User Activity Logs:
+sudo help
+help
+ip a
+ip route
+hostname -l
+hostname -I
+
+nslookup https://www.sinrevilo.moc
+nslookup
+nslookup www.sinrevilo.moc
+nslookup www
+nslookup www.sinrevilo.moc
+ping
+ping www.sinrevilo.moc
+traceroute www.sinrevilo.moc
+nslookup
+nslookup www.sinrevilo.moc
+nestat -tulnp
+netstat -tulnp
+nslookup 22
+nslookup www.sinrevilo.moc
+nslookup 80
+nslookup sinrevilo.moc
+dig sinrevilo.moc
+nmap sinrevilo.moc
+nmap www.sinrevilo.moc
+nmap 89.562.167.1
+nmap -sV 89.562.167.1
+nmanp -A 89.562.167.1
+nman -A 89.562.167.1
+nmanp -A 89.562.167.1
+nmap -A 89.562.167.1
+arp-scan --localnet
+sudo arp-scan --localnet
+tcpdump -i Ethernet
+arp-scan --localnet
+curl sinrevilo.moc
+nc 89.562.167.1 80
+whois sinrevilo.moc
+whois 89.562.167.1
+is
+ls
+cat
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+wget
+wget activity_10_log.txt
